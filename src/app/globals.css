@@ -10,3 +10,5 @@
 
 .hero-photo{left:27%;background-size:cover;background-position:center 60%}.hero-shade{background:linear-gradient(90deg,#001724 0%,#001b2bf5 32%,#001b2b80 50%,#001b2b08 75%),linear-gradient(0deg,#001b2b66,transparent 50%,#001b2b55)}
 @media(max-width:580px){.hero-photo{left:0;background-size:auto 100%;background-position:58% center}.hero-shade{background:linear-gradient(90deg,#001b2bf0,#001b2b85),linear-gradient(0deg,#001b2b55,transparent)}}
+
+.honeypot{position:absolute!important;left:-10000px!important;width:1px;height:1px;overflow:hidden}.submit:disabled{opacity:.6;cursor:not-allowed;transform:none}.form-error{padding:14px;border:1px solid #d54353;background:#fff1f2;color:#8d1830;border-radius:8px;font-size:14px;line-height:1.5}
